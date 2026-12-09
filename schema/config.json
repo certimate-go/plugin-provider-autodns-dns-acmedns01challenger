@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "autodns-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "endpoint",
+        "valueType": "text",
+        "labelKey": "plugin.autodns-dns.config.endpoint",
+        "inputType": "url"
+      },
+      {
+        "name": "context",
+        "valueType": "text",
+        "labelKey": "plugin.autodns-dns.config.context"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.autodns-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

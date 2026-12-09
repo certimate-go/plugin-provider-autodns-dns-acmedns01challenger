@@ -1,0 +1,9 @@
+{
+  "plugin.autodns-dns.name": "Autodns",
+  "plugin.autodns-dns.description": "通过 Autodns 完成 ACME DNS-01 验证。",
+  "plugin.autodns-dns.access.apiUser": "API 用户",
+  "plugin.autodns-dns.access.apiPassword": "API 密码",
+  "plugin.autodns-dns.config.endpoint": "端点",
+  "plugin.autodns-dns.config.context": "上下文",
+  "plugin.autodns-dns.config.httpTimeout": "HTTP 超时"
+}

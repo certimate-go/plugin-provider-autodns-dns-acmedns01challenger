@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "autodns-dns",
+  "access_provider_type": "autodns-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "autodns-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.autodns-dns.name",
+  "description": "ACME DNS-01 via Autodns."
+}

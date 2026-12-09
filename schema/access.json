@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "autodns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiUser",
+        "valueType": "text",
+        "labelKey": "plugin.autodns-dns.access.apiUser",
+        "required": true
+      },
+      {
+        "name": "apiPassword",
+        "valueType": "secret",
+        "labelKey": "plugin.autodns-dns.access.apiPassword",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
